@@ -49,6 +49,14 @@ python student_performance_tracker.py
 python linear_search.py
 Use code with caution.
 
+# Binary Search
+
+A quick Python script for finding a target value in a sorted list using binary search. Right now it's set up as a standalone script (`binary_search.py`) with a hardcoded list (`10` through `90`) and target (`70`), printing the index when found or `Target not found` otherwise.
+
+## How to run
+```bash
+python binary_search.py
+
 Author
 
 • zackryzhafran-hue
